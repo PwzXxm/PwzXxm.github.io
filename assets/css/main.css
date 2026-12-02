@@ -16,7 +16,6 @@
   --muted: #727774;
   --faint: #9DA29E;
   --accent: #3A6355;
-  --accent-hover: #232524;
 
   /* Quiet Sumi mineral syntax tokens */
   --syn-kw: #8C433B;
@@ -46,7 +45,6 @@
   --muted: #848B86;
   --faint: #565C58;
   --accent: #77A896;
-  --accent-hover: #F4F4F0;
 
   --syn-kw: #CF7C72;
   --syn-str: #82AD90;
@@ -279,11 +277,6 @@ a:any-link:focus-visible {
   color: var(--text);
 }
 
-.post {
-  --link-color: var(--text);
-  --link-hover-color: var(--accent);
-}
-
 .post-header {
   margin-bottom: 2.2rem;
 }
@@ -351,14 +344,14 @@ a:any-link:focus-visible {
 }
 
 :is(.post, .prose) a:any-link {
-  color: var(--link-color, var(--accent));
+  color: var(--text);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
 
 :is(.post, .prose) a:any-link:is(:hover, :focus-visible) {
-  color: var(--link-hover-color, var(--accent-hover));
+  color: var(--accent);
 }
 
 .prose ul,
