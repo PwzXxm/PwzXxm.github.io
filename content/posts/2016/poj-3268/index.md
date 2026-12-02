@@ -6,9 +6,9 @@ draft: false
 topics: ["Algorithms"]
 ---
 
-There are one cow from each \\(N\\) (\\(1 \le N \le 1000\\)) farms want to go to the number X farm to have a party, hurrah! One cow from each farm need to go to the party and go back. There are \\(M\\) (\\(1 \le M \le 100,000\\)) weighted (represents time) one-direction roads connects pairs of roads. Cows are smart though, they want to go via the shortest path. The question is, what is the longest time the cow will take.
+There are one cow from each \(N\) (\(1 \le N \le 1000\)) farms want to go to the number X farm to have a party, hurrah! One cow from each farm need to go to the party and go back. There are \(M\) (\(1 \le M \le 100{,}000\)) weighted (represents time) one-direction roads connects pairs of roads. Cows are smart though, they want to go via the shortest path. The question is, what is the longest time the cow will take.
 
-Link: [http://poj.org/problem?id=3268]
+[Problem on POJ](http://poj.org/problem?id=3268)
 
 <br>
 <br>
@@ -17,9 +17,9 @@ Link: [http://poj.org/problem?id=3268]
 <br>
 
 ### Solution
-First thought is Floyd algorithm, but look at the data for vertex `N` is no larger than 1000. We know the complexity of Floyd is \\(V^3\\) which is 1e9 in this case. This will definitely not work.
+First thought is Floyd algorithm, but look at the data for vertex `N` is no larger than 1000. We know the complexity of Floyd is \(V^3\) which is 1e9 in this case. This will definitely not work.
 
-It is easy to find out that if you consider each cow goes back to their farm after the party. It becomes that from one source what’s the shortest path to each vertex. Sounds familiar? We can use Dijkstra for this part since the complexity is \\(O(\left|E\right|log\left|V\right|\\)), worst case \\(O(\left|E\right|+|V|log|V|)\\).
+It is easy to find out that if you consider each cow goes back to their farm after the party. It becomes that from one source what’s the shortest path to each vertex. Sounds familiar? We can use Dijkstra for this part since the complexity is \(O(|E|\log |V|)\), worst case \(O(|E| + |V|\log |V|)\).
 
 But how can we find the shortest path when each cow goes for the party?
 

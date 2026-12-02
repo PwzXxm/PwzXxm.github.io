@@ -36,9 +36,9 @@ Every node in the tree has either 0 or 2 children.
 ### Complete Binary Tree
 Every level except possibly the last level, has maximum number of nodes. All nodes in the last level are all at the left of the tree continuously.
 
-Total number of nodes \\(k\\) | Height of tree \\(h\\)
+Total number of nodes \(k\) | Height of tree \(h\)
 --- | ---
-\\(2^h \le k \lt 2^{h+1} - 1\\) | \\(h = \lfloor\log_2k\rfloor\\)
+\(2^h \le k \lt 2^{h+1} - 1\) | \(h = \lfloor\log_2k\rfloor\)
 
 ![complete_bt](complete_binary_tree.gif)
 ![complete_bt_1](complete_binary_tree_1.gif)
@@ -47,7 +47,7 @@ Total number of nodes \\(k\\) | Height of tree \\(h\\)
 ## Implementation
 
 ### Array
-Array can be used to store a tree, usually in breadth-first order. It is quite good at store a complete binary tree as it will not waste spaces. The root is store at the index \\(i = 0\\), and its children are stored in \\(i = 1\\) and \\(i = 2\\). It has property that **A node at \\(i\\), its children at \\(2i + 1\\) (left) and \\(2i + 2\\) (right)**. However, it wastes a lot of spaces when storing other trees other than complete binary trees.
+Array can be used to store a tree, usually in breadth-first order. It is quite good at store a complete binary tree as it will not waste spaces. The root is store at the index \(i = 0\), and its children are stored in \(i = 1\) and \(i = 2\). It has property that **A node at \(i\), its children at \(2i + 1\) (left) and \(2i + 2\) (right)**. However, it wastes a lot of spaces when storing other trees other than complete binary trees.
 
 ### Struct or Class
 Creating nodes and connect them to their parents.

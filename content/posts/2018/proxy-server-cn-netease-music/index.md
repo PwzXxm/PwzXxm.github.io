@@ -6,14 +6,14 @@ draft: false
 topics: ["Practices"]
 ---
 
-Sometimes we need to access Chinese content, like Youku Video, Netease Music (Cloud Music) and QQ music. It is very annoying to get "Can Only Be Streamed in Mainland China" or similar messages. Being tired of that, fortunately I have got a VPS from Aliyun and I build a proxy server using [Shadowsocks](https://shadowsocks.org/en/index.html) on it and everything works smoothly now.
+Sometimes we need to access Chinese content, like Youku Video, Netease Music (Cloud Music) and QQ music. It is very annoying to get "Can Only Be Streamed in Mainland China" or similar messages. Being tired of that, fortunately I have got a VPS from Aliyun and I build a proxy server using [Shadowsocks](https://shadowsocks.org/) on it and everything works smoothly now.
 
 ### VPS
 You need to have a VPS with **Chinese** IP address, there are tons of choices, like Aliyun(Alibaba Cloud) and Tencent Cloud etc.
 
 
 ### Install Server
-Then `ssh` to your cloud server or any other tools to get into your server and install **Shadowsocks**, you can follow the instruction [here](https://shadowsocks.org/en/download/servers.html). I use the Python version.
+Then `ssh` to your cloud server and install **Shadowsocks** using the [server deployment guide](https://shadowsocks.org/doc/deploying.html). I used the Python version.
 
 
 ### Config Shadowsocks
@@ -63,7 +63,7 @@ ssserver -c /etc/shadowsocks/ss.json
 ```
 
 ### Install Client
-Finally, install clients on devices and start using it! You could install clients from [here](https://shadowsocks.org/en/download/clients.html). For macOS, I recommend [Shadowsocks X](https://github.com/yangfeicheung/Shadowsocks-X) with Overseas mode.
+Finally, install a [Shadowsocks client](https://shadowsocks.org/doc/getting-started.html#gui-clients) on each device. For macOS, I used Shadowsocks X with Overseas mode.
 
 I prefer to use Shadowsocks client with PAC rather than using proxy for the overall system.
 
@@ -112,5 +112,5 @@ It's only the basic setup for Shadowsocks. For advanced topics, check
 
 - https://github.com/shadowsocks/shadowsocks/wiki
 
-- https://shadowsocks.org/en/config/advanced.html
+- https://shadowsocks.org/doc/advanced.html
 

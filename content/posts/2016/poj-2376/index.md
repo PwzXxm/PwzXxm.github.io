@@ -6,16 +6,16 @@ draft: false
 topics: ["Algorithms"]
 ---
 
-\\(N\\) (\\(1 \le N \le 25,000\\)) cows, each cow only available for a interval of time.
-\\(T\\) (\\(1 \le T \le 1,000,000\\)) shifts.
-Find minimum number of cows to complete \\(T\\) shifts.
+\(N\) (\(1 \le N \le 25{,}000\)) cows, each cow only available for a interval of time.
+\(T\) (\(1 \le T \le 1{,}000{,}000\)) shifts.
+Find minimum number of cows to complete \(T\) shifts.
 
 Link: http://poj.org/problem?id=2376
 
 
 ### Notes
 - Each shift must has at least one cow assigned to it.
-- A cow finishes after the end time. That is, if there are two cows, start and end at \\((1, 3)\\) and \\((4, 10)\\) respectively. It is considered as an continuous internal and accepted case for \\(T = 10\\).
+- A cow finishes after the end time. That is, if there are two cows, start and end at \((1, 3)\) and \((4, 10)\) respectively. It is considered as an continuous internal and accepted case for \(T = 10\).
 - There can not have any gap between these cows's working intervals.
 - Use `scanf()` for input otherwise it will run out of the time limit.
 

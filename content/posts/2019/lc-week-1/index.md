@@ -10,7 +10,7 @@ This is the first week of LeetCode Challenges. It includes weekly contest 155 an
 https://leetcode.com/contest/weekly-contest-155
 
 ### 1200. Minimum Absolute Difference
-https://leetcode.com/contest/weekly-contest-155/problems/minimum-absolute-difference/
+https://leetcode.com/problems/minimum-absolute-difference/
 
 Brute force. Find the minimum absolute difference and then iterate the list again to output the pairs with minimum absolute difference.
 
@@ -43,7 +43,7 @@ public:
 
 
 ### 1201. Ugly Number III
-https://leetcode.com/contest/weekly-contest-155/problems/ugly-number-iii/
+https://leetcode.com/problems/ugly-number-iii/
 
 Binary search + inclusion/exclusion principle. The number of integers that is divisible by `A` and `B` is equal to the number of integers divisible by `A` plus the number of integers divisible by `b` and minus the number of integers divisible by both `A` and `B`. The theory can be applied to the case when it is divisible by three numbers.
 
@@ -83,7 +83,7 @@ public:
 
 
 ### 1202. Smallest String With Swaps
-https://leetcode.com/contest/weekly-contest-155/problems/smallest-string-with-swaps/
+https://leetcode.com/problems/smallest-string-with-swaps/
 
 Union find. We can find that if it is swappable for the letters at index `(1,2)` and `(2,5)`, the letters at `1, 2, 5` can be in arbitrary order.
 
@@ -143,7 +143,7 @@ public:
 ```
 
 ## 1203. Sort Items by Groups Respecting Dependencies
-https://leetcode.com/contest/weekly-contest-155/problems/sort-items-by-groups-respecting-dependencies/
+https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/
 
 Topological sort twice.
 
