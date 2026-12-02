@@ -1,0 +1,9 @@
+<footer class="site-footer">
+  <div>© {{ site.Params.since }}–{{ now.Year }} {{ site.Params.handle | default site.Title }}</div>
+  <div class="footer-links">
+    {{- with site.Params.github }}<a href="{{ . }}" target="_blank" rel="noopener">GitHub</a>{{ end -}}
+    {{- with site.Params.linkedin }}<a href="{{ . }}" target="_blank" rel="noopener">LinkedIn</a>{{ end -}}
+    {{- with site.Params.email }}<a href="mailto:{{ . }}">Email</a>{{ end -}}
+    <a href="/index.xml">RSS</a>
+  </div>
+</footer>

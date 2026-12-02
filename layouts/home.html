@@ -1,0 +1,24 @@
+{{ define "main" }}
+  {{- $posts := where site.RegularPages "Section" "posts" -}}
+
+  {{- with index $posts 0 }}
+    {{- $excerpt := .Params.description | default (index (findRE "(?s)<p>.*?</p>" .Content 1) 0 | plainify | htmlUnescape) -}}
+    <section class="latest-section" aria-label="Latest post">
+      <a class="latest-card" href="{{ .RelPermalink }}">
+        <span class="latest-label">Latest</span>
+        <h2 class="latest-title">{{ .Title }}</h2>
+        <p class="latest-meta">
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006 · 01 · 02" }}</time>
+          · {{ .ReadingTime }} min read
+        </p>
+        {{- with $excerpt }}
+          <p class="latest-excerpt">{{ . }}</p>
+        {{- end }}
+      </a>
+    </section>
+  {{- end }}
+
+  {{- with (after 1 $posts).ByDate.Reverse }}
+    {{ partial "post-list.html" (dict "posts" . "label" "Archived posts") }}
+  {{- end }}
+{{ end }}

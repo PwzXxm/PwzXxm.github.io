@@ -1,0 +1,10 @@
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" | default (.Get "caption") | default "" -}}
+{{- $caption := .Get "caption" -}}
+{{- with .Page.Resources.Get (path.Base $src) -}}
+  {{- $src = .RelPermalink -}}
+{{- end -}}
+<figure>
+  <img src="{{ $src }}" alt="{{ $alt }}" loading="lazy" />
+  {{- with $caption }}<figcaption>{{ . }}</figcaption>{{ end -}}
+</figure>

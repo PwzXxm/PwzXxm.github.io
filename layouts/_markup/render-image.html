@@ -1,0 +1,12 @@
+{{- $dest := .Destination -}}
+{{- with .Page.Resources.Get $dest -}}
+  {{- $dest = .RelPermalink -}}
+{{- end -}}
+{{- if .Title -}}
+<figure>
+  <img src="{{ $dest | safeURL }}" alt="{{ .Text }}" loading="lazy" />
+  <figcaption>{{ .Title }}</figcaption>
+</figure>
+{{- else -}}
+<img src="{{ $dest | safeURL }}" alt="{{ .Text }}" loading="lazy" />
+{{- end -}}

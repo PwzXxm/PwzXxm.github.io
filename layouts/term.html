@@ -1,0 +1,6 @@
+{{ define "main" }}
+  <h1 class="visually-hidden">{{ .Title }}</h1>
+  {{ partial "topic-nav.html" (dict "current" .RelPermalink "postCount" (len .Pages)) }}
+
+  {{ partial "post-list.html" (dict "posts" .Pages "label" "Posts") }}
+{{ end }}

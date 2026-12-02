@@ -1,7 +1,7 @@
 # PwzXxm
 
-Generating [pwzxxm.com](https://pwzxxm.com) using [Hugo](https://gohugo.io/) and powered by [LoveIt Theme](https://themes.gohugo.io/loveit/).
+Personal website and blog at [pwzxxm.com](https://pwzxxm.com), built with [Hugo](https://gohugo.io/).
 
-~~Generating [www.pwzxxm.com](http://www.pwzxxm.com) using [Jekyll](https://jekyllrb.com/).~~
+## License
 
-**Visit [Blog](https://pwzxxm.com) for details.**
+Site templates, styles, and code snippets are licensed under the [MIT License](LICENSE). Written articles and media in `content/` are © Patrick Weizhi Xu, all rights reserved.

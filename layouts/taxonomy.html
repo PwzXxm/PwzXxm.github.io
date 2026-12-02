@@ -1,0 +1,7 @@
+{{ define "main" }}
+  <h1 class="visually-hidden">Topics</h1>
+  {{- $allPosts := where site.RegularPages "Section" "posts" -}}
+  {{ partial "topic-nav.html" (dict "current" .RelPermalink "postCount" (len $allPosts)) }}
+
+  {{ partial "post-list.html" (dict "posts" $allPosts "label" "Posts") }}
+{{ end }}
