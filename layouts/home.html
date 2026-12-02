@@ -1,6 +1,26 @@
 {{ define "main" }}
   {{- $posts := where site.RegularPages "Section" "posts" -}}
-  {{- range $posts.GroupByDate "2006" }}
+
+  {{- with index $posts 0 }}
+    {{- $excerpt := .Params.description | default (index (findRE "(?s)<p>.*?</p>" .Content 1) 0 | plainify | htmlUnescape) -}}
+    <section class="latest-section" aria-label="Latest post">
+      <a class="latest-card" href="{{ .RelPermalink }}">
+        <div class="latest-top">
+          <span class="latest-label">Latest</span>
+          <span class="latest-meta">
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006 · 01 · 02" }}</time>
+            · {{ .ReadingTime }} min read
+          </span>
+        </div>
+        <h2 class="latest-title">{{ .Title }}</h2>
+        {{- with $excerpt }}
+          <p class="latest-excerpt">{{ . }}</p>
+        {{- end }}
+      </a>
+    </section>
+  {{- end }}
+
+  {{- range (after 1 $posts).GroupByDate "2006" }}
     <section class="year-group">
       <h2 class="year-heading">{{ .Key }}</h2>
       <ul class="post-list">
@@ -8,7 +28,7 @@
           <li class="post-row">
             <a class="post-row-link" href="{{ .RelPermalink }}">
               <span class="post-row-title">{{ .Title }}</span>
-              <time class="post-row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "01 · 02" }}</time>
+              <time class="post-row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006 · 01" }}</time>
             </a>
           </li>
         {{- end }}

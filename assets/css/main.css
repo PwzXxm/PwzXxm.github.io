@@ -138,8 +138,65 @@ a {
 }
 
 /* --------------------------------------------------------------------------
-   Home Chronological Archive
+   Home Latest Spotlight & Chronological Archive
    -------------------------------------------------------------------------- */
+.latest-section {
+  margin-bottom: 2.85rem;
+}
+
+.latest-card {
+  display: block;
+}
+
+.latest-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.latest-label {
+  font-size: 0.73rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.latest-meta {
+  font-size: 0.84rem;
+  color: var(--faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.latest-title {
+  font-family: var(--font-heading);
+  font-size: 1.26rem;
+  font-weight: 480;
+  line-height: 1.32;
+  letter-spacing: -0.018em;
+  color: var(--text);
+  margin: 0;
+}
+
+.latest-card:hover .latest-title {
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 4px;
+}
+
+.latest-excerpt {
+  margin: 0.45rem 0 0;
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: var(--muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
 .year-group {
   margin-bottom: 2rem;
 }

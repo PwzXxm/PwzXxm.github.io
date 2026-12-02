@@ -17,19 +17,14 @@ enableEmoji = true
     posts = "/:contentbasename/"
 
 [[menus.main]]
-  name = "Writing"
-  pageRef = "/"
-  weight = 1
-
-[[menus.main]]
   name = "Topics"
   pageRef = "/tags"
-  weight = 2
+  weight = 1
 
 [[menus.main]]
   name = "About"
   pageRef = "/about"
-  weight = 3
+  weight = 2
 
 [params]
   author = "Patrick Weizhi Xu"
