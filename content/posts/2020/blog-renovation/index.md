@@ -88,7 +88,7 @@ jobs:
 
 ## Tips, Pitfalls and Final Thoughts
 
-* While migrating from Jekyll to Hugo, the posts can be converted using these [tools](https://gohugo.io/tools/migrations/).
+* While migrating from Jekyll to Hugo, the posts can be converted using [Hugo's Jekyll importer](https://gohugo.io/commands/hugo_import_jekyll/).
 * Migrate Disqus comments to Valine using [disqus-to-valine](https://taosky.github.io/disqus-to-valine/).
 * The lookup order for layouts and assets (css, scss) are root directory and then under `/themes/` folder. Therefore, if you want to customise anything in the theme, you can create a similar path on the root directory to overwrite the files in the theme.
 * It is a bit odd how to support multilingual tags. You need to create a folder for each tag and then have a Markdown file containing its translation.

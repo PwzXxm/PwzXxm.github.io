@@ -4,7 +4,7 @@ date: 2018-04-23
 draft: false
 ---
 
-There are \\(M \times N\\) \\((1 \le M, N \le 15)\\)square tiles. Each tile can be flipped and the color of tile can change between black(1) and white(0).
+There are \(M \times N\) \((1 \le M, N \le 15)\) square tiles. Each tile can be flipped and the color of tile can change between black(1) and white(0).
 
 When you flip a tile, 4 adjacent tiles will also be flipped. Note that the four adjacent flipped tiles will NOT cause their adjacent tiles to flip.
 
@@ -16,7 +16,7 @@ Link: http://poj.org/problem?id=3279
 
 ![flip_1](fliptile_1.png)
 
-<sub>*1 lexicographical order: When you read from left to right, compare each of character of them, see which one is less in alphabetically order. For example, \\(AA \lt AB \lt BA \lt BB\\). In this case, we read from left to right, up to down* </sub>
+<sub>*1 lexicographical order: When you read from left to right, compare each of character of them, see which one is less in alphabetically order. For example, \(AA \lt AB \lt BA \lt BB\). In this case, we read from left to right, up to down* </sub>
 
 ```
 0 0 0       0 0 0       1 0 0
@@ -40,7 +40,7 @@ Link: http://poj.org/problem?id=3279
 
 ### Solution
 
-If we try to brute force, with time complexity of \\(O(2^{MN})\\), we would definitely fail. Why \\(O(2^{MN})\\)? Each tile can have two states - flip or not flip, and there are total number \\(M \times N\\) square tiles.
+If we try to brute force, with time complexity of \(O(2^{MN})\), we would definitely fail. Why \(O(2^{MN})\)? Each tile can have two states - flip or not flip, and there are total number \(M \times N\) square tiles.
 
 We can see that a square tile';s color is only determined by the flip states of its adjacent tiles and its own flip state.
 
@@ -64,14 +64,14 @@ Another way to think about this is that if you know the tile's left, upper, righ
 
 Final two questions, how should we start and check if it success after flips? 
 
-- To start, iterate all possibilities \\(2^N\\) of the first row.
+- To start, iterate all possibilities \(2^N\) of the first row.
 - Check the color of the last row, if there is any black tile, no luck.
 
 We also need to store and maintain the minimum number of flips and the flip states of the optimal answer.
 
 Since we loop from the least lexicographical configurations, first minimum solution is the final answer, so don't worry.
 
-Time complexity: \\(O(MN2^N)\\)
+Time complexity: \(O(MN2^N)\)
 
 
 ### AC Code

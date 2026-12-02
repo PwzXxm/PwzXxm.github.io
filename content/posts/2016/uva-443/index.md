@@ -4,7 +4,7 @@ date: 2016-03-20T22:30:00+11:00
 draft: false
 ---
 
-Find \\(n\\)th \\( (1 \le n \le 5842)\\) number whose only prime factors are 2, 3, 5 or 7.
+Find \(n\)th \((1 \le n \le 5842)\) number whose only prime factors are 2, 3, 5 or 7.
 
 
 Link: https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=384
@@ -62,7 +62,7 @@ We have:
 | num | store the 4 humble numbers and find the smallest one to fill into the `ans` array |
 | ans | store all previous results |
 
-For every humble number \\(a\\), there must exist a humble number \\(b, b \lt a\\) so that \\(\lbrace  a = kb, k \in \lbrace 2, 3, 5, 7\rbrace \rbrace\\)
+For every humble number \(a\), there must exist a humble number \(b, b \lt a\) so that \(\lbrace  a = kb, k \in \lbrace 2, 3, 5, 7\rbrace \rbrace\)
 
 ```cpp
 #include<iostream>

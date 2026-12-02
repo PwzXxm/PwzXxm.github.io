@@ -4,7 +4,7 @@ date: 2016-03-24
 draft: false
 ---
 
-Given an array with size \\(N \times N (N \le 100)\\), find the maximum value of its subarray.
+Given an array with size \(N \times N (N \le 100)\), find the maximum value of its subarray.
 
 
 Link: [Problem on UVa](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=44)
@@ -16,17 +16,17 @@ Link: [Problem on UVa](https://uva.onlinejudge.org/index.php?option=com_onlineju
 <br>
 
 ### Solutions
-First thought is to brute force - find all possible subarrays then the time complexity will be \\(O(N^6)\\). TLE for sure.
+First thought is to brute force - find all possible subarrays then the time complexity will be \(O(N^6)\). TLE for sure.
 
 
-Then comes up with an algorithm that takes \\(O(N^4)\\), which is enough to AC.
+Then comes up with an algorithm that takes \(O(N^4)\), which is enough to AC.
 
 
-However, it can be \\(O(N^3)\\), see solution 2.
+However, it can be \(O(N^3)\), see solution 2.
 
 
 #### Solution 1
-We build a `sum` array which is the sum of the numbers in rectangle area with  the top-left of the array and bottom-right node \\(i, j)\\).
+We build a `sum` array which is the sum of the numbers in rectangle area with  the top-left of the array and bottom-right node \((i, j)\).
 
 
 Then as we can see at the graph below, it is obvious that
@@ -84,7 +84,7 @@ int main(void) {
 
 #### Solution 2
 In one dimension, if we want to find the maximum sum of successive elements, we have equation:
-$$ d[k] = max(d[k-1]+d[k], d[k])$$
+$$ d[k] = \max(d[k-1]+d[k], d[k])$$
 There is a small improvement. By using greedy, we know if the sum is less than 0, there is no point to "add" it, we can just discard it.
 
 

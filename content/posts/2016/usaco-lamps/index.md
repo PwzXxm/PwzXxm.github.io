@@ -4,7 +4,7 @@ date: 2016-08-31
 draft: false
 ---
 
-A set of \\(N\\) \\((10 \le N \le 100)\\) lamps, numbered from 1 to N.
+A set of \(N\) \((10 \le N \le 100)\) lamps, numbered from 1 to N.
 
 Four types of button:
 
@@ -13,13 +13,13 @@ Button type | Usage
 1 | flip all lamps (On to Off, Off to On)
 2 | flip odd numbered lamps (e.g. 1, 3, 5)
 3 | flip even numbered lamps (e.g. 2, 4, 6)
-4 | flip \\(3k+1 \; with \; k \ge 0\\) numbered lamps (e.g. 1, 4, 7)
+4 | flip \(3k+1 \text{ with } k \ge 0\) numbered lamps (e.g. 1, 4, 7)
 
 <br>
 
-Given \\(C\\) (number of button presses, \\(0 \le C \le 10000\\)) and final state of some of the lamps, find all possible distinct configuration.
+Given \(C\) (number of button presses, \(0 \le C \le 10000\)) and final state of some of the lamps, find all possible distinct configuration.
 
-At the start, all lamps are ON and \\(C = 0\\).
+At the start, all lamps are ON and \(C = 0\).
 <br>
 <br>
 <br>
@@ -31,13 +31,13 @@ From the description, we can know that:
 
 1. Every 6 lamps is a loop, because the least common multiple of 1, 2, 3 (button 1 changes every lamps, button 2 changes one of 2 lamps and button 3 changes one of 3 lamps) is 6.
 
-2. If you press the same button twice, it has the same affect that if you don't press the button. In logic symbols,  \\( \sim(\sim p) = p \\). A button only can be switched on or off, and there are 4 types of buttons. Therefore, there are \\( 2^4 = 16 \\) possibilities.
+2. If you press the same button twice, it has the same affect that if you don't press the button. In logic symbols,  \( \sim(\sim p) = p \). A button only can be switched on or off, and there are 4 types of buttons. Therefore, there are \( 2^4 = 16 \) possibilities.
 
 Then
 
-- for \\(C = 0\\), check current state
-- for \\(C = 1\\), press each button once
-- for \\( C \ge 2 \\), check every 16 possibilities.
+- for \(C = 0\), check current state
+- for \(C = 1\), press each button once
+- for \( C \ge 2 \), check every 16 possibilities.
 
 It is a good opportunity to practice `bitset` though. Take care that `bitset` does not have build-in sort supported in `set` :(
 
