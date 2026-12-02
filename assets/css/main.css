@@ -133,6 +133,7 @@ a:any-link:focus-visible {
 
 .latest-label {
   display: block;
+  margin-block-end: 0.75rem;
 }
 
 .latest-title {
@@ -224,19 +225,6 @@ a:any-link:focus-visible {
 /* --------------------------------------------------------------------------
    Single Post & Prose Typography
    -------------------------------------------------------------------------- */
-.post-back {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-size: var(--text-small);
-  color: var(--muted);
-  margin-bottom: 1.5rem;
-}
-
-.post-back:hover {
-  color: var(--text);
-}
-
 .post-header {
   margin-bottom: 2.2rem;
 }
