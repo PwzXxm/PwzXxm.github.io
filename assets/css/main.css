@@ -96,8 +96,7 @@ a {
 
 .brand {
   font-family: var(--font-heading);
-  font-weight: 600;
-  font-size: 1.05rem;
+  font-size: 1.125rem;
   letter-spacing: -0.015em;
   color: var(--text);
 }
@@ -140,34 +139,22 @@ a {
 /* --------------------------------------------------------------------------
    Home Latest Spotlight & Chronological Archive
    -------------------------------------------------------------------------- */
-.latest-section {
-  margin-bottom: 2.85rem;
-}
-
 .latest-card {
   display: block;
 }
 
-.latest-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
-  margin-bottom: 0.35rem;
+.latest-label,
+.year-heading {
+  margin: 0 0 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--faint);
+  font-variant-numeric: tabular-nums;
 }
 
 .latest-label {
-  font-size: 0.73rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--accent);
-}
-
-.latest-meta {
-  font-size: 0.84rem;
-  color: var(--faint);
-  font-variant-numeric: tabular-nums;
+  display: block;
 }
 
 .latest-title {
@@ -186,6 +173,13 @@ a {
   text-underline-offset: 4px;
 }
 
+.latest-meta {
+  margin: 0.25rem 0 0;
+  font-size: 0.84rem;
+  color: var(--faint);
+  font-variant-numeric: tabular-nums;
+}
+
 .latest-excerpt {
   margin: 0.45rem 0 0;
   font-size: 0.92rem;
@@ -201,13 +195,10 @@ a {
   margin-bottom: 2rem;
 }
 
-.year-heading {
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: var(--faint);
-  margin: 0 0 0.45rem 0;
-  letter-spacing: 0.02em;
-  font-variant-numeric: tabular-nums;
+.latest-section + .year-group {
+  margin-top: 1.4rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--border);
 }
 
 .post-list {
