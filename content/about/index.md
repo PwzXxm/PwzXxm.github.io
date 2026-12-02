@@ -3,7 +3,7 @@ title: "About"
 layout: "about"
 ---
 
-I'm a senior software engineer. Previously, I worked on the [Milvus](https://milvus.io/) vector database, focusing on core search engine performance and search paradigms.
+I'm a senior software engineer. Previously, I worked on the [Milvus](https://github.com/milvus-io/milvus) vector database, focusing on core search engine performance and search paradigms.
 
 I've kept [this blog](/the-story-about-the-blog/) since 2015 as a place to think clearly in writing and share notes on software, technology, and ideas.
 
