@@ -1,0 +1,17 @@
+{{ define "main" }}
+  <div class="about-card">
+    {{- with resources.Get site.Params.avatar }}
+      <img class="about-avatar" src="{{ .RelPermalink }}" alt="{{ site.Params.author }}" />
+    {{- end }}
+    <div>
+      <h1 class="page-title" style="margin: 0;">{{ site.Params.author }}</h1>
+      {{- with site.Params.subtitle }}
+        <div class="about-subtitle">{{ . }}</div>
+      {{- end }}
+    </div>
+  </div>
+
+  <div class="prose">
+    {{ .Content }}
+  </div>
+{{ end }}

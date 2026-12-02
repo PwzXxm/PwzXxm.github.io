@@ -1,6 +1,16 @@
+Content License (content/)
+--------------------------
+Copyright (c) 2015–present Patrick Weizhi Xu. All rights reserved.
+Written articles, essays, and original media under `content/` may not be
+republished or redistributed without permission, except for brief quotations
+with attribution and a link to the original post.
+
+
+Code License (Templates, Styles & Code Snippets)
+------------------------------------------------
 The MIT License (MIT)
 
-Copyright (c) 2015 Patrick Xu
+Copyright (c) 2015–present Patrick Weizhi Xu
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,4 +29,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-

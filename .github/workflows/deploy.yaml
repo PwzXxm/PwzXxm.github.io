@@ -18,8 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          submodules: true  # Fetch Hugo themes (true OR recursive)
-          fetch-depth: 0    # Fetch all history for .GitInfo and .Lastmod
+          fetch-depth: 0    # Fetch history for accurate timestamps
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3

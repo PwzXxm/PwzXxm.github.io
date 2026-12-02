@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale | default "en" }}" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ if .IsHome }}{{ site.Title }} — {{ site.Params.author }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}</title>
+  {{- $desc := .Description | default .Summary | plainify | truncate 160 | default site.Params.description -}}
+  <meta name="description" content="{{ $desc }}" />
+  <link rel="canonical" href="{{ .Permalink }}" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  {{- with .OutputFormats.Get "rss" }}
+    <link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ site.Title }}" />
+  {{- end }}
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      } catch (e) {}
+    })();
+  </script>
+  {{- $css := resources.Get "css/main.css" | minify | fingerprint -}}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" />
+</head>
+<body>
+  <div class="site-wrap">
+    {{- partial "header.html" . -}}
+    <main id="main-content">
+      {{- block "main" . }}{{ end -}}
+    </main>
+    {{- partial "footer.html" . -}}
+  </div>
+
+  <script>
+    (function () {
+      function setTheme(next) {
+        document.documentElement.setAttribute("data-theme", next);
+        try { localStorage.setItem("theme", next); } catch (e) {}
+        var btn = document.getElementById("theme-toggle");
+        if (btn) btn.textContent = next === "light" ? "◐" : "◑";
+      }
+
+      function toggleTheme() {
+        var cur = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+        setTheme(cur === "light" ? "dark" : "light");
+      }
+
+      var btn = document.getElementById("theme-toggle");
+      if (btn) {
+        btn.textContent = document.documentElement.getAttribute("data-theme") === "dark" ? "◑" : "◐";
+        btn.addEventListener("click", toggleTheme);
+      }
+
+      window.addEventListener("keydown", function (e) {
+        if (e.metaKey || e.ctrlKey || e.altKey) return;
+        var tag = e.target && e.target.tagName;
+        if (tag === "INPUT" || tag === "TEXTAREA" || e.target.isContentEditable) return;
+        if (e.key === "d" || e.key === "D") toggleTheme();
+      });
+
+      document.querySelectorAll(".prose .highlight").forEach(function (block) {
+        var code = block.querySelector("code");
+        if (!code) return;
+        var langMatch = code.className && code.className.match(/language-([a-zA-Z0-9_+-]+)/);
+        var lang = langMatch ? langMatch[1] : "";
+        var bar = document.createElement("div");
+        bar.className = "code-bar";
+        var label = document.createElement("span");
+        label.textContent = lang;
+        var copy = document.createElement("button");
+        copy.type = "button";
+        copy.className = "copy-btn";
+        copy.textContent = "Copy";
+        copy.addEventListener("click", function () {
+          if (navigator.clipboard) navigator.clipboard.writeText(code.innerText).catch(function () {});
+          copy.textContent = "Copied ✓";
+          setTimeout(function () { copy.textContent = "Copy"; }, 1400);
+        });
+        bar.appendChild(label);
+        bar.appendChild(copy);
+        block.insertBefore(bar, block.firstChild);
+      });
+    })();
+  </script>
+</body>
+</html>

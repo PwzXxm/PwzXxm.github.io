@@ -1,0 +1,21 @@
+{{ define "main" }}
+  <h1 class="page-title">Topics</h1>
+  {{- $allPosts := where site.RegularPages "Section" "posts" -}}
+  <div class="topics-grid">
+    <a class="topic-pill active" href="/tags/">All<small>{{ len $allPosts }}</small></a>
+    {{- range .Data.Terms.ByCount }}
+      <a class="topic-pill" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}<small>{{ .Count }}</small></a>
+    {{- end }}
+  </div>
+
+  <ul class="post-list">
+    {{- range $allPosts }}
+      <li class="post-row">
+        <a class="post-row-link" href="{{ .RelPermalink }}">
+          <span class="post-row-title">{{ .Title }}</span>
+          <time class="post-row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        </a>
+      </li>
+    {{- end }}
+  </ul>
+{{ end }}
