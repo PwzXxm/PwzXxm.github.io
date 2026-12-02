@@ -10,7 +10,7 @@ enableEmoji = true
   pagerSize = 100
 
 [taxonomies]
-  tag = "tags"
+  topic = "topics"
 
 [permalinks]
   [permalinks.page]
@@ -18,7 +18,7 @@ enableEmoji = true
 
 [[menus.main]]
   name = "Topics"
-  pageRef = "/tags"
+  pageRef = "/topics"
   weight = 1
 
 [[menus.main]]
@@ -34,7 +34,6 @@ enableEmoji = true
   github = "https://github.com/PwzXxm"
   linkedin = "https://linkedin.com/in/patrick-weizhi-xu"
   since = 2015
-  signature = "ʕ •ᴥ•ʔ"
   avatar = "images/avatar.png"
 
 [outputs]

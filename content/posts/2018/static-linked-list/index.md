@@ -3,7 +3,7 @@ title: "Static Linked List - Another Way To Represent Graphs"
 date: 2018-05-29
 draft: false
 
-tags: ["Graph", "Data-Structure"]
+topics: ["Algorithms"]
 ---
 
 Static Linked List is a data structure that stores linked list in static arrays. It is usually used to represent graphs. It is very interesting that its Chinese name literally translated as "Linked Forward Star". You have two choices of paths to understand this.

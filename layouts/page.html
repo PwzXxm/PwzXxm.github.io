@@ -7,10 +7,10 @@
         <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
         <span>·</span>
         <span>{{ .ReadingTime }} min read</span>
-        {{- with .GetTerms "tags" }}
+        {{- with .GetTerms "topics" }}
           <span>·</span>
           {{- range . }}
-            <a class="meta-tag" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>
+            <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
           {{- end }}
         {{- end }}
       </div>

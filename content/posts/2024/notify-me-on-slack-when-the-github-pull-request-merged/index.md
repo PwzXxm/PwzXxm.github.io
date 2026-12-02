@@ -3,7 +3,7 @@ title: "Notify Me on Slack when the GitHub Pull Request Merged"
 date: 2024-10-08T18:21:55+08:00
 draft: false
 
-tags: ["Practice"]
+topics: ["Practices"]
 ---
 
 Tired of refreshing the GitHub web pages and waiting for the PR from colleagues to be merged.

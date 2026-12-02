@@ -2,8 +2,6 @@
 title: "UVa 443 Humble Numbers"
 date: 2016-03-20T22:30:00+11:00
 draft: false
-
-tags: ["UVa"]
 ---
 
 Find \\(n\\)th \\( (1 \le n \le 5842)\\) number whose only prime factors are 2, 3, 5 or 7.

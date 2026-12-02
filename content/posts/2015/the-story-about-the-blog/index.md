@@ -3,7 +3,7 @@ title: "The Story About the Blog"
 date: 2015-12-12
 draft: false
 
-tags: ["Blog"]
+topics: ["Blogs"]
 ---
 
 [PwzXxm](https://www.pwzxxm.com) is my first blog and also my first website I have ever built. I knew only a little bit of HTML before I started this project. I learned CSS and JavaScript while I'm building the site. I also read a lot of source code and blog posts about how other people build their own site using [Jekyll](http://jekyllrb.com/). It took me seven days. Finally, on the 10th of December, 2015, the site went alive.

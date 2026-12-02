@@ -3,7 +3,7 @@ title: "Build a Proxy Server to Access Chinese IP Including Netease Music"
 date: 2018-03-23T15:39:00+11:00
 draft: false
 
-tags: ["Practice"]
+topics: ["Practices"]
 ---
 
 Sometimes we need to access Chinese content, like Youku Video, Netease Music (Cloud Music) and QQ music. It is very annoying to get "Can Only Be Streamed in Mainland China" or similar messages. Being tired of that, fortunately I have got a VPS from Aliyun and I build a proxy server using [Shadowsocks](https://shadowsocks.org/en/index.html) on it and everything works smoothly now.

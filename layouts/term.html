@@ -1,21 +1,6 @@
 {{ define "main" }}
-  <h1 class="page-title">#{{ .Title }}</h1>
-  {{- $allPosts := where site.RegularPages "Section" "posts" -}}
-  <div class="topics-grid">
-    <a class="topic-pill" href="/tags/">All<small>{{ len $allPosts }}</small></a>
-    {{- range site.Taxonomies.tags.ByCount }}
-      <a class="topic-pill{{ if eq .Page.RelPermalink $.RelPermalink }} active{{ end }}" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}<small>{{ .Count }}</small></a>
-    {{- end }}
-  </div>
+  <h1 class="visually-hidden">{{ .Title }}</h1>
+  {{ partial "topic-nav.html" (dict "current" .RelPermalink "postCount" (len .Pages)) }}
 
-  <ul class="post-list">
-    {{- range .Pages }}
-      <li class="post-row">
-        <a class="post-row-link" href="{{ .RelPermalink }}">
-          <span class="post-row-title">{{ .Title }}</span>
-          <time class="post-row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
-        </a>
-      </li>
-    {{- end }}
-  </ul>
+  {{ partial "post-list.html" (dict "posts" .Pages "label" "Posts") }}
 {{ end }}

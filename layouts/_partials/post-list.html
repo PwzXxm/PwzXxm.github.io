@@ -1,0 +1,10 @@
+<ul class="post-list post-list-plain" role="list" aria-label="{{ .label }}">
+  {{- range .posts }}
+    <li class="post-row">
+      <a class="post-row-link" href="{{ .RelPermalink }}">
+        <time class="post-row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006 · 01" }}</time>
+        <span class="post-row-title">{{ .Title }}</span>
+      </a>
+    </li>
+  {{- end }}
+</ul>

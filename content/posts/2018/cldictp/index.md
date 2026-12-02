@@ -3,7 +3,7 @@ title: "CLDictP: A Command-Line Dictionary Tool"
 date: 2018-07-04
 draft: false
 
-tags: ["Perl"]
+topics: ["Perl"]
 ---
 
 A command line dictionary written in Perl using Merriam-Webster APIs.

@@ -1,0 +1,8 @@
+{{- $index := site.GetPage "/topics" -}}
+<nav class="topic-nav" aria-label="Filter by topic">
+  <a class="topic-link" href="{{ $index.RelPermalink }}"{{ if eq $.current $index.RelPermalink }} aria-current="page"{{ end }}>All</a>
+  {{- range site.Taxonomies.topics.ByCount }}
+    <a class="topic-link" href="{{ .Page.RelPermalink }}"{{ if eq $.current .Page.RelPermalink }} aria-current="page"{{ end }}>{{ .Page.LinkTitle }}</a>
+  {{- end }}
+</nav>
+<p class="topic-summary">Showing {{ .postCount }} {{ cond (eq .postCount 1) "post" "posts" }}</p>

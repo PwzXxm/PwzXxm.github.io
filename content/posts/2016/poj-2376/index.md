@@ -3,7 +3,7 @@ title: "POJ 2376 Cleaning Shifts"
 date: 2016-03-16
 draft: false
 
-tags: ["Greedy", "POJ"]
+topics: ["Algorithms"]
 ---
 
 \\(N\\) (\\(1 \le N \le 25,000\\)) cows, each cow only available for a interval of time.

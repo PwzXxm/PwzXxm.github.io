@@ -3,7 +3,7 @@ title: "Binary Tree"
 date: 2016-01-15
 draft: false
 
-tags: ["Data-Structure"]
+topics: ["Algorithms"]
 ---
 
 Binary tree is called so because of its shape. It's like a tree, it have leaves and a root. In computer science, the "tree" is usually upside down, the root at the top and leaves grow below it. It is binary so it every node only can have 0, 1 or 2 leaves.

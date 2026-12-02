@@ -2,8 +2,6 @@
 title: "UVa 108 Maximum Sum"
 date: 2016-03-24
 draft: false
-
-tags: ["UVa"]
 ---
 
 Given an array with size \\(N \times N (N \le 100)\\), find the maximum value of its subarray.

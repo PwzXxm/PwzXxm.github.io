@@ -2,8 +2,6 @@
 title: "POJ 3050 Hopscotch"
 date: 2016-03-14T22:22:00+11:00
 draft: false
-
-tags: ["POJ"]
 ---
 
 There is a 5 * 5 array filled with integers. You can only go up, down, left and right. You can start on any point in the array and can only move 5 times. Therefore, you will get 6 integers.

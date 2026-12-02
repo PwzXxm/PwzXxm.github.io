@@ -3,7 +3,7 @@ title: "Blog Renovation - From Jekyll to Hugo"
 date: 2020-12-27T14:43:36+11:00
 draft: false
 
-tags: ["Blog"]
+topics: ["Blogs"]
 ---
 
 In the past years, the blog was generated using [Jekyll](https://jekyllrb.com/).

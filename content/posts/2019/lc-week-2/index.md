@@ -2,8 +2,6 @@
 title: "LeetCode Weekly Contest 156 and others"
 date: 2019-10-02
 draft: false
-
-tags: [LeetCode]
 ---
 
 Second week of LeetCode Challenge. Participated the virtual contest.

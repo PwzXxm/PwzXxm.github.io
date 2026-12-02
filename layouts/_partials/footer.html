@@ -1,5 +1,5 @@
 <footer class="site-footer">
-  <div>© {{ site.Params.since }}–{{ now.Year }} {{ site.Params.handle | default site.Title }} · {{ site.Params.signature }}</div>
+  <div>© {{ site.Params.since }}–{{ now.Year }} {{ site.Params.handle | default site.Title }}</div>
   <div class="footer-links">
     {{- with site.Params.github }}<a href="{{ . }}" target="_blank" rel="noopener">GitHub</a>{{ end -}}
     {{- with site.Params.linkedin }}<a href="{{ . }}" target="_blank" rel="noopener">LinkedIn</a>{{ end -}}

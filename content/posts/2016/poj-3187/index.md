@@ -2,8 +2,6 @@
 title: "POJ 3187 Backward Digits Sums"
 date: 2016-03-14
 draft: false
-
-tags: ["POJ"]
 ---
 
 There are 1 to \\(N\\) digits (\\(1\le N \le 10\\)) in certain order. Add adjacent numbers together to get the next line, until the there is only one number left.(Just like Pascal's triangle)
