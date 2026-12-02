@@ -22,7 +22,8 @@
       } catch (e) {}
     })();
   </script>
-  {{- $css := resources.Get "css/main.css" | minify | fingerprint -}}
+  {{- $theme := resources.Get "css/theme.css" | resources.ExecuteAsTemplate "css/theme.generated.css" hugo.Data.theme_colors -}}
+  {{- $css := slice $theme (resources.Get "css/main.css") | resources.Concat "css/site.css" | minify | fingerprint -}}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" />
 </head>
 <body{{ if .IsHome }} class="home"{{ end }}>

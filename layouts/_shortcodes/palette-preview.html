@@ -1,0 +1,28 @@
+{{- $id := printf "colours-%d" .Ordinal -}}
+{{- $themes := slice "light" "dark" -}}
+<table class="colour-table" aria-label="Site colours">
+  <thead>
+    <tr>
+      <th scope="col" id="{{ $id }}-colour">Colour</th>
+      <th scope="col">Variable</th>
+      <th scope="col">UI</th>
+      <th scope="col">Syntax highlighting</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{- range $entry := hugo.Data.theme_colors }}
+    {{- $variableID := printf "%s-%s" $id .token }}
+    <tr>
+      <td headers="{{ $id }}-colour {{ $variableID }}">
+        {{- range $theme := $themes }}
+        {{- $colour := index $entry $theme }}
+        <span class="colour-swatch" data-swatch-theme="{{ $theme }}" style="{{ printf "--swatch-color: %s" $colour | safeCSS }}" role="img" aria-label="{{ $colour }}"></span>
+        {{- end }}
+      </td>
+      <th scope="row" id="{{ $variableID }}"><code>--{{ .token }}</code></th>
+      <td>{{ .ui }}</td>
+      <td>{{ .syntax }}</td>
+    </tr>
+    {{- end }}
+  </tbody>
+</table>

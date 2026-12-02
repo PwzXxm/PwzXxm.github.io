@@ -1,0 +1,12 @@
+:root,
+[data-theme="light"] {
+  {{- range . }}
+  --{{ .token }}: {{ .light }};
+  {{- end }}
+}
+
+[data-theme="dark"] {
+  {{- range . }}
+  --{{ .token }}: {{ .dark }};
+  {{- end }}
+}

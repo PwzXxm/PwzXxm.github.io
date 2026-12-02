@@ -1,0 +1,58 @@
+- token: bg
+  ui: Page background
+  light: "#F4F4F0"
+  dark: "#151716"
+- token: bg-2
+  ui: Callout background
+  syntax: Code background
+  light: "#EAEAE4"
+  dark: "#1D201E"
+- token: border
+  ui: Borders and dividers
+  light: "#E1E1DA"
+  dark: "#272B29"
+- token: border-strong
+  ui: Strong borders and underlines
+  light: "#D0D0C6"
+  dark: "#353A37"
+- token: faint
+  ui: Archive dates and list markers
+  light: "#9DA29E"
+  dark: "#565C58"
+- token: syn-cm
+  syntax: Comments
+  light: "#8E9490"
+  dark: "#69706B"
+- token: muted
+  ui: Secondary text
+  light: "#727774"
+  dark: "#848B86"
+- token: text
+  ui: Text and headings
+  syntax: Plain code text
+  light: "#232524"
+  dark: "#D2D6D3"
+- token: syn-kw
+  syntax: Keywords and operators
+  light: "#8C433B"
+  dark: "#CF7C72"
+- token: syn-type
+  syntax: Types and namespaces
+  light: "#6B5344"
+  dark: "#B89F8D"
+- token: syn-num
+  syntax: Numbers
+  light: "#8F6438"
+  dark: "#C99D6B"
+- token: syn-str
+  syntax: Strings
+  light: "#476953"
+  dark: "#82AD90"
+- token: accent
+  ui: Link hover and focus
+  light: "#3A6355"
+  dark: "#77A896"
+- token: syn-fn
+  syntax: Functions, tags, and attributes
+  light: "#3D5B78"
+  dark: "#7EA3C4"

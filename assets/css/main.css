@@ -1,30 +1,8 @@
-/* ==========================================================================
-   PwzXxm — Flexoki Layout × Quiet Sumi Palette (Custom Hugo Stylesheet)
-   ========================================================================== */
-
 *, *::before, *::after {
   box-sizing: border-box;
 }
 
-:root,
-[data-theme="light"] {
-  --bg: #F4F4F0;
-  --bg-2: #EAEAE4;
-  --border: #E1E1DA;
-  --border-strong: #D0D0C6;
-  --text: #232524;
-  --muted: #727774;
-  --faint: #9DA29E;
-  --accent: #3A6355;
-
-  /* Quiet Sumi mineral syntax tokens */
-  --syn-kw: #8C433B;
-  --syn-str: #476953;
-  --syn-fn: #3D5B78;
-  --syn-cm: #8E9490;
-  --syn-num: #8F6438;
-  --syn-type: #6B5344;
-
+:root {
   --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
   --font-heading: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
   --font-mono: "SF Mono", ui-monospace, "Menlo", "Monaco", "Consolas", monospace;
@@ -34,24 +12,6 @@
   --text-small: 0.875em;
   --text-smaller: 0.8em;
   --line-height: 1.5;
-}
-
-[data-theme="dark"] {
-  --bg: #151716;
-  --bg-2: #1D201E;
-  --border: #272B29;
-  --border-strong: #353A37;
-  --text: #D2D6D3;
-  --muted: #848B86;
-  --faint: #565C58;
-  --accent: #77A896;
-
-  --syn-kw: #CF7C72;
-  --syn-str: #82AD90;
-  --syn-fn: #7EA3C4;
-  --syn-cm: #69706B;
-  --syn-num: #C99D6B;
-  --syn-type: #B89F8D;
 }
 
 html {
@@ -457,6 +417,52 @@ a:any-link:focus-visible {
   text-align: left;
 }
 
+.prose .colour-table {
+  table-layout: fixed;
+}
+
+.colour-table :is(th, td) {
+  padding-inline: 0.4rem;
+  text-align: left;
+}
+
+.prose .colour-table th {
+  color: var(--text);
+}
+
+.colour-table thead th:first-child {
+  width: 4rem;
+  white-space: nowrap;
+}
+
+.colour-table thead th:nth-child(2) {
+  width: 9.25rem;
+}
+
+.colour-table th[scope="row"] {
+  font-weight: inherit;
+  border-bottom-color: var(--border);
+}
+
+.colour-table th[scope="row"] code {
+  padding: 0;
+  background: none;
+}
+
+.colour-swatch {
+  display: block;
+  inline-size: 3rem;
+  aspect-ratio: 6 / 5;
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  background: var(--swatch-color);
+}
+
+html[data-theme="light"] .colour-swatch[data-swatch-theme="dark"],
+html[data-theme="dark"] .colour-swatch[data-swatch-theme="light"] {
+  display: none;
+}
+
 /* MathML display blocks */
 .math-block {
   display: block;
@@ -656,6 +662,26 @@ a:any-link:focus-visible {
 }
 
 @media (max-width: 600px) {
+  .prose .colour-table {
+    font-size: var(--text-smaller);
+  }
+
+  .colour-table :is(th, td) {
+    padding-inline: 0.125rem;
+  }
+
+  .colour-table thead th:first-child {
+    width: 3rem;
+  }
+
+  .colour-table thead th:nth-child(2) {
+    width: 4.75rem;
+  }
+
+  .colour-swatch {
+    inline-size: 2.5rem;
+  }
+
   .post-list-plain {
     list-style-type: disc;
     padding-inline-start: 1em;
