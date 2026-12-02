@@ -13,3 +13,7 @@ I've kept [this blog](/the-story-about-the-blog/) since 2015 as a place to think
 - LinkedIn: [patrick-weizhi-xu](https://linkedin.com/in/patrick-weizhi-xu)
 - Email: [patrick.weizhixu@gmail.com](mailto:patrick.weizhixu@gmail.com)
 - RSS: [pwzxxm.com/index.xml](/index.xml)
+
+## Support the blog
+
+If a post helped you, you can [leave a tip on Ko-fi](https://ko-fi.com/patrickxu).
