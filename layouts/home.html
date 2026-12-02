@@ -18,19 +18,16 @@
     </section>
   {{- end }}
 
-  {{- range (after 1 $posts).GroupByDate "2006" }}
-    <section class="year-group">
-      <h2 class="year-heading">{{ .Key }}</h2>
-      <ul class="post-list">
-        {{- range .Pages }}
-          <li class="post-row">
-            <a class="post-row-link" href="{{ .RelPermalink }}">
-              <span class="post-row-title">{{ .Title }}</span>
-              <time class="post-row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006 · 01" }}</time>
-            </a>
-          </li>
-        {{- end }}
-      </ul>
-    </section>
+  {{- with (after 1 $posts).ByDate.Reverse }}
+    <ul class="post-list post-list-plain" role="list" aria-label="Archived posts">
+      {{- range . }}
+        <li class="post-row">
+          <a class="post-row-link" href="{{ .RelPermalink }}">
+            <time class="post-row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006 · 01" }}</time>
+            <span class="post-row-title">{{ .Title }}</span>
+          </a>
+        </li>
+      {{- end }}
+    </ul>
   {{- end }}
 {{ end }}

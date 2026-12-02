@@ -25,7 +25,7 @@
   {{- $css := resources.Get "css/main.css" | minify | fingerprint -}}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" />
 </head>
-<body>
+<body{{ if .IsHome }} class="home"{{ end }}>
   <div class="site-wrap">
     {{- partial "header.html" . -}}
     <main id="main-content">
