@@ -1,7 +1,7 @@
 ---
 title: "Redesigning PwzXxm"
 date: 2026-12-01
-draft: true
+draft: false
 description: "A simpler homepage, a topic index, and the colours used in light and dark mode."
 
 topics: ["Blogs"]
